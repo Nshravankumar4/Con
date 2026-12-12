@@ -1,0 +1,1 @@
+See the root README.md for build instructions, simulator scope, signal flow, and DLT setup. This is a learning simulator, not the proprietary Hyundai Mobis ALTON/SFC SDK and does not connect to vehicle hardware.
